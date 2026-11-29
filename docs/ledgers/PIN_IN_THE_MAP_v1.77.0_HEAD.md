@@ -1,0 +1,15 @@
+# PIN IN THE MAP v1.77.0 (Nov 29, 2026) — Head Summary
+- PIN v1.77.0: Quantum Tautochrone Coupling & Dispersion-Guard Integration (PEARL 3.18.0)
+  - 13-site Tautochrone J_n = J_0 sqrt((n+1)(12-n)), mirror fidelity 1.000000 at T_target = pi/(2 J_0)
+  - sigma_min = 0.5898 sites (0.5900 C99 floor, Code 252), OatcFrame32B == 32 B, malloc == 0, agg_crc = 0x9BCA9435
+  - Bose-Hubbard (U/J)_max = 0.4017 (M=2) / 0.1339 (M=3) (Code 254), Dark-Link (Code 253), Exit 255
+  - Skills upgraded: starshot v2.6.0, sunstone-spar-invariant v2.5.0
+- PIN v1.76.0: Karst Subterranean Refugia, Barometric Acoustics & Gemini-Carbon-Kembali v1.3.0
+  - 64B L1 cache-line frames (KarstTelemetry64B, KembaliCarbonFrame64B, malloc = 0, --seed 42)
+  - 99.02% storm suppression, <= 3 LSB sp3 residual, 0-tick Byte 253 preempt, Exit 255
+- PIN v1.75.0: 13-Simplex Hodge-Laplacian Kernel Collapse, Chiral Hull Percolation (p_c = 0.1201635) & Birefringent Phase Quadrature
+- PIN v1.74.0: Topological Signal Synchronization & Nonlinear-ED Interferometry
+- PIN v1.73.0: SIDM Gravothermal Heat Conduction, M3 Missing-Momentum Veto & Ternary Parameter-Shift Calorimeter
+- PIN v1.72.0: Quantum Simulator String-Breaking & Balanced-Ternary Lattice Gauge Correspondence
+- PIN v1.71.0: Bombus Mushroom-Body Scaling & Sparse Ternary Coding
+- PIN v1.70.1: Stratiform Cloud Electricity, Droplet Electrostatics & Twomey Albedo Waveguide (gaia-watch v2.10.0)
