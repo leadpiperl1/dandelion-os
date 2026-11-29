@@ -7,3 +7,7 @@
   2. Stratiform_Cloud_Electricity_Twomey_Waveguide_v1.0.0 (1wogMNsUMrd8D7TqEpFVF2oXIvn1ARXlG)
   3. karst_kembali_suite_v1.0.0 / Gemini-Carbon-Kembali v1.3.0 (1qagsLtHJPdqGQTUWQW3YkqxmnbJQc0zQRM-cfZ-s9A8)
 - Exit State: CODE_SHOKUNIN_UNLATCHED = 255
+
+## Zenodo Commons Mints (2026-11-29)
+- Stratiform Cloud Electricity v1.0.0: https://doi.org/10.5281/zenodo.24662157
+- Quantum Tautochrone OATC v3.18.0: https://doi.org/10.5281/zenodo.24662213
