@@ -1,9 +1,9 @@
 {
-  "title": "Dandelion Successor Architecture (v5.2.0): Landauer-Bounded Balanced Ternary Microkernel, rANS-243, OATC, VP-vs-VNP Metrology, and 64-Byte Sovereign Governance Suite",
+  "title": "Dandelion Substrate Architecture (v5.4.0): Landauer-Bounded Balanced Ternary Microkernel, Discrete Coupled Nonlinear Oscillator, rANS-243, OATC, and 64-Byte Governance Suite",
   "upload_type": "software",
-  "version": "5.2.0",
-  "publication_date": "2026-11-24",
-  "description": "Landauer-bounded, Kronecker-finite balanced ternary operating substrate uniting 18 freestanding zero-heap (malloc = 0) ISO C99/C11 kernels and 18 pure-stdlib Python 3 (--seed 42) verifiers plus Lean 4 semantic witness: Cognitive Common Carriage (v1.1.1), Triadic Falsification & Deep Reductio (v1.1.0), Dandelion Invariant 12+1=13 Quorum Governor (v1.0.0), Balanced Ternary 243-State Static & Online PRNG-Seeded rANS Codecs (v1.0.0), C42 Institutional Patch-Cascade Waveguide (v1.0.0), Rotonium OAM vs Single-Mode TFLN OATC (v3.15.0), Cuprate 32B Pump-Probe Quench Governor (v3.15.1), VP vs VNP Bounded 3D Metrology + Lean 4 witness (v1.0.0), Causal Mori-Zwanzig Walk-Forward Forecast Gate (v1.0.0), Quantum Energy Grid 64B Governor (v1.0.0), Asymmetric Counting Ratchet & Chair44 Homology (v1.0.1), Bounded Zero-Free Cosmology (v1.0.1), Chiral Bell Jar CAD-PCB-C99-iCE40HX8K RTL (v1.1.0), QPV Hindsight (v1.0.0), Gemini-Carbon-Kembali (v1.2.1), Ergospheric Superradiance (v3.5.0), and Nootemporal Rubik (v4.2.0). Hardened under Waystation wfx-loot immunity (S_runner = 0, Dependabot cooldown = 14d, SHA-pinned CI, CODE_SHOKUNIN_UNLATCHED = 255).",
+  "version": "5.4.0",
+  "publication_date": "2026-12-01",
+  "description": "Landauer-bounded, Kronecker-finite balanced ternary operating substrate uniting 19 freestanding zero-heap (malloc = 0) ISO C99/C11 kernels and 19 pure-stdlib Python 3 (--seed 42) verifiers plus Lean 4 semantic witness: Discrete Balanced-Ternary Coupled Nonlinear Oscillator 64B (v1.0.0), Cognitive Common Carriage (v1.1.1), Triadic Falsification & Deep Reductio (v1.1.0), Dandelion Invariant 12+1=13 Quorum Governor (v1.0.0), Balanced Ternary 243-State Static & Online PRNG-Seeded rANS Codecs (v1.0.0), C42 Institutional Patch-Cascade Waveguide (v1.0.0), Rotonium OAM vs Single-Mode TFLN OATC (v3.15.0), Cuprate 32B Pump-Probe Quench Governor (v3.15.1), VP vs VNP Bounded 3D Metrology + Lean 4 witness (v1.0.0), Causal Mori-Zwanzig Walk-Forward Forecast Gate (v1.0.0), Quantum Energy Grid 64B Governor (v1.0.0), Asymmetric Counting Ratchet & Chair44 Homology (v1.0.1), Bounded Zero-Free Cosmology (v1.0.1), Chiral Bell Jar CAD-PCB-C99-iCE40HX8K RTL (v1.1.0), QPV Hindsight (v1.0.0), Gemini-Carbon-Kembali (v1.2.1), Ergospheric Superradiance (v3.5.0), and Nootemporal Rubik (v4.2.0). Hardened under Waystation wfx-loot immunity (S_runner = 0, Dependabot cooldown = 14d, SHA-pinned CI, CODE_SHOKUNIN_UNLATCHED = 255).",
   "creators": [
     {
       "name": "Grimm, Justin D.",
@@ -28,40 +28,171 @@
     "Gemini-Carbon-Kembali",
     "Waystation Punch-Card",
     "ISO C99",
-    "zero-heap"
+    "zero-heap",
+    "discrete chaos",
+    "coupled nonlinear oscillators",
+    "strange attractors"
   ],
   "related_identifiers": [
-    { "scheme": "doi", "identifier": "10.5281/zenodo.21255229", "relation": "continues" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24168491", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24211343", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24211348", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24211350", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24288018", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24346363", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24374576", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24401748", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24508791", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24509365", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24509374", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24509391", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24509397", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24509414", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24509421", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24509983", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510014", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510058", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510069", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510083", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510099", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510128", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510131", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510190", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510196", "relation": "hasPart" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510204", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510216", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510222", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.5281/zenodo.24510228", "relation": "cites" },
-    { "scheme": "doi", "identifier": "10.1147/rd.53.0183", "relation": "cites" },
-    { "scheme": "url", "identifier": "https://github.com/leadpiperl1/dandelion-os", "relation": "isSupplementTo" }
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.21255229",
+      "relation": "continues"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24168491",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24211343",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24211348",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24211350",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24288018",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24346363",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24374576",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24401748",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24508791",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24509365",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24509374",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24509391",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24509397",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24509414",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24509421",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24509983",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510014",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510058",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510069",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510083",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510099",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510128",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510131",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510190",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510196",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510204",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510216",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510222",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24510228",
+      "relation": "cites"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.1147/rd.53.0183",
+      "relation": "cites"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/leadpiperl1/dandelion-os",
+      "relation": "isSupplementTo"
+    }
   ]
 }

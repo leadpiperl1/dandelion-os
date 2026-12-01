@@ -24,7 +24,8 @@ C_BINARIES := \
 	$(BUILD_DIR)/libcuprate_pump_probe_quench_32b_v3_15_1.so \
 	$(BUILD_DIR)/libvp_vnp_bounded_3d_metrology_64b_v1_0_0.so \
 	$(BUILD_DIR)/walk_forward_forecast_gate_v1_0_0 \
-	$(BUILD_DIR)/quantum_energy_grid_governor_64b_v1_0_0
+	$(BUILD_DIR)/quantum_energy_grid_governor_64b_v1_0_0 \
+	$(BUILD_DIR)/ternary_coupled_oscillator_64b_v1_0_0
 
 .PHONY: all verify verify-malloc clean
 
@@ -98,6 +99,10 @@ $(BUILD_DIR)/walk_forward_forecast_gate_v1_0_0: src/walk_forward_forecast_gate_v
 	@mkdir -p $(BUILD_DIR)
 	$(CC) $(CFLAGS_C99_STRICT) $< -lm -o $@
 
+$(BUILD_DIR)/ternary_coupled_oscillator_64b_v1_0_0: src/ternary_coupled_oscillator_64b_v1_0_0.c
+	@mkdir -p $(BUILD_DIR)
+	$(CC) $(CFLAGS_C99_STRICT) $< -o $@
+
 $(BUILD_DIR)/quantum_energy_grid_governor_64b_v1_0_0: src/quantum_energy_grid_governor_64b_v1_0_0.c
 	@mkdir -p $(BUILD_DIR)
 	$(CC) $(CFLAGS_C99_STRICT) $< -lm -o $@
@@ -126,6 +131,7 @@ verify: verify-malloc
 	$(BUILD_DIR)/rotonium_oam_vs_tfln_oatc_audit_v1_0_0 > $(BUILD_DIR)/rotonium_oatc_c99_receipt.txt
 	$(BUILD_DIR)/walk_forward_forecast_gate_v1_0_0 > $(BUILD_DIR)/walk_forward_c99_receipt.txt
 	$(BUILD_DIR)/quantum_energy_grid_governor_64b_v1_0_0 > $(BUILD_DIR)/quantum_grid_c99_receipt.json
+	$(BUILD_DIR)/ternary_coupled_oscillator_64b_v1_0_0 42 0 0 512 > $(BUILD_DIR)/ternary_oscillator_c99_receipt.txt
 	$(MAKE) --no-print-directory -C hardware/chiral_bell_jar_v1_1_0 BUILD_DIR="$(BUILD_DIR)/cbj" verify
 	$(PYTHON) madras/dandelion_communicator_madras_v5_0_0.py --verify
 	$(PYTHON) benchmarks/verify_agency_liability_countermodel_v1_1_0.py --seed 42 > $(BUILD_DIR)/cognitive_carriage_py_receipt.json
@@ -145,8 +151,9 @@ verify: verify-malloc
 	$(PYTHON) benchmarks/verify_vp_vnp_bounded_3d_metrology_v1_0_0.py --seed 42 --c-source src/vp_vnp_bounded_3d_metrology_64b_v1_0_0.c --lean-witness verification/StatementWitness_VPVNP_v1_0_0.lean --json-out "$(BUILD_DIR)/vp_vnp_receipt.json" > /dev/null
 	$(PYTHON) benchmarks/verify_walk_forward_forecast_gate_v1_0_0.py --seed 42 > $(BUILD_DIR)/walk_forward_py_receipt.txt
 	$(PYTHON) benchmarks/verify_quantum_energy_dandelion_parity_v1_0_0.py --seed 42 > $(BUILD_DIR)/quantum_grid_py_receipt.json
+	$(PYTHON) benchmarks/verify_ternary_chaos_attractor_v1_0_0.py --seed 42 --bin $(BUILD_DIR)/ternary_coupled_oscillator_64b_v1_0_0 > $(BUILD_DIR)/ternary_oscillator_py_receipt.txt
 	env -u BASH_ENV bash "$(CURDIR)/scripts/audit_wfx_loot.sh" "$(CURDIR)"
-	@echo "[ === DANDELION OS v5.2.0 VERIFICATION SUITE PASSED (malloc = 0, --seed 42, CODE_SHOKUNIN_UNLATCHED = 255) === ]"
+	@echo "[ === DANDELION OS v5.4.0 VERIFICATION SUITE PASSED (malloc = 0, --seed 42, CODE_SHOKUNIN_UNLATCHED = 255) === ]"
 
 clean:
 	rm -rf "$(BUILD_DIR)"
