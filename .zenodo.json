@@ -1,9 +1,9 @@
 {
-  "title": "Dandelion Substrate Architecture (v5.5.0): Landauer-Bounded Balanced Ternary Microkernel, 1D/2D Coupled Nonlinear Oscillators, rANS-243, OATC, and 64-Byte Governance Suite",
+  "title": "Dandelion Substrate Architecture (v5.6.0): Landauer-Bounded Balanced Ternary Microkernel, 1D/2D Coupled Nonlinear Oscillators, Basin-Entropy Analyzer, rANS-243, OATC, and 64-Byte Governance Suite",
   "upload_type": "software",
-  "version": "5.5.0",
+  "version": "5.6.0",
   "publication_date": "2026-12-01",
-  "description": "Landauer-bounded, Kronecker-finite balanced ternary operating substrate uniting 20 freestanding zero-heap (malloc = 0) ISO C99/C11 kernels and 20 pure-stdlib Python 3 (--seed 42) verifiers plus Lean 4 semantic witness: Discrete Balanced-Ternary 2D Coupled-Map Lattice 64B (v1.0.0), Discrete Balanced-Ternary Coupled Nonlinear Oscillator 64B (v1.0.0), Cognitive Common Carriage (v1.1.1), Triadic Falsification & Deep Reductio (v1.1.0), Dandelion Invariant 12+1=13 Quorum Governor (v1.0.0), Balanced Ternary 243-State Static & Online PRNG-Seeded rANS Codecs (v1.0.0), C42 Institutional Patch-Cascade Waveguide (v1.0.0), Rotonium OAM vs Single-Mode TFLN OATC (v3.15.0), Cuprate 32B Pump-Probe Quench Governor (v3.15.1), VP vs VNP Bounded 3D Metrology + Lean 4 witness (v1.0.0), Causal Mori-Zwanzig Walk-Forward Forecast Gate (v1.0.0), Quantum Energy Grid 64B Governor (v1.0.0), Asymmetric Counting Ratchet & Chair44 Homology (v1.0.1), Bounded Zero-Free Cosmology (v1.0.1), Chiral Bell Jar CAD-PCB-C99-iCE40HX8K RTL (v1.1.0), QPV Hindsight (v1.0.0), Gemini-Carbon-Kembali (v1.2.1), Ergospheric Superradiance (v3.5.0), and Nootemporal Rubik (v4.2.0). Hardened under Waystation wfx-loot immunity (S_runner = 0, Dependabot cooldown = 14d, SHA-pinned CI, CODE_SHOKUNIN_UNLATCHED = 255).",
+  "description": "Landauer-bounded, Kronecker-finite balanced ternary operating substrate uniting 21 freestanding zero-heap (malloc = 0) ISO C99/C11 kernels and 21 pure-stdlib Python 3 (--seed 42) verifiers plus Lean 4 semantic witness: Multi-Seed Discrete Lyapunov-Proxy & Basin-Entropy Analyzer 64B (v1.0.0), Discrete Balanced-Ternary 2D Coupled-Map Lattice 64B (v1.0.0), Discrete Balanced-Ternary Coupled Nonlinear Oscillator 64B (v1.0.0), Cognitive Common Carriage (v1.1.1), Triadic Falsification & Deep Reductio (v1.1.0), Dandelion Invariant 12+1=13 Quorum Governor (v1.0.0), Balanced Ternary 243-State Static & Online PRNG-Seeded rANS Codecs (v1.0.0), C42 Institutional Patch-Cascade Waveguide (v1.0.0), Rotonium OAM vs Single-Mode TFLN OATC (v3.15.0), Cuprate 32B Pump-Probe Quench Governor (v3.15.1), VP vs VNP Bounded 3D Metrology + Lean 4 witness (v1.0.0), Causal Mori-Zwanzig Walk-Forward Forecast Gate (v1.0.0), Quantum Energy Grid 64B Governor (v1.0.0), Asymmetric Counting Ratchet & Chair44 Homology (v1.0.1), Bounded Zero-Free Cosmology (v1.0.1), Chiral Bell Jar CAD-PCB-C99-iCE40HX8K RTL (v1.1.0), QPV Hindsight (v1.0.0), Gemini-Carbon-Kembali (v1.2.1), Ergospheric Superradiance (v3.5.0), and Nootemporal Rubik (v4.2.0). Hardened under Waystation wfx-loot immunity (S_runner = 0, Dependabot cooldown = 14d, SHA-pinned CI, CODE_SHOKUNIN_UNLATCHED = 255).",
   "creators": [
     {
       "name": "Grimm, Justin D.",
@@ -32,7 +32,8 @@
     "discrete chaos",
     "coupled nonlinear oscillators",
     "strange attractors",
-    "coupled-map lattice"
+    "coupled-map lattice",
+    "basin entropy"
   ],
   "related_identifiers": [
     {
