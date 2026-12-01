@@ -28,7 +28,8 @@ C_BINARIES := \
 	$(BUILD_DIR)/ternary_coupled_oscillator_64b_v1_0_0 \
 	$(BUILD_DIR)/ternary_cml_2d_64b_v1_0_0 \
 	$(BUILD_DIR)/ternary_basin_entropy_64b_v1_0_0 \
-	$(BUILD_DIR)/ternary_attractor_3d_64b_v1_0_0
+	$(BUILD_DIR)/ternary_attractor_3d_64b_v1_0_0 \
+	$(BUILD_DIR)/ternary_kuramoto_ring_64b_v1_0_0
 
 .PHONY: all verify verify-malloc clean
 
@@ -118,6 +119,10 @@ $(BUILD_DIR)/ternary_attractor_3d_64b_v1_0_0: src/ternary_attractor_3d_64b_v1_0_
 	@mkdir -p $(BUILD_DIR)
 	$(CC) $(CFLAGS_C99_STRICT) $< -o $@
 
+$(BUILD_DIR)/ternary_kuramoto_ring_64b_v1_0_0: src/ternary_kuramoto_ring_64b_v1_0_0.c
+	@mkdir -p $(BUILD_DIR)
+	$(CC) $(CFLAGS_C99_STRICT) $< -o $@
+
 $(BUILD_DIR)/quantum_energy_grid_governor_64b_v1_0_0: src/quantum_energy_grid_governor_64b_v1_0_0.c
 	@mkdir -p $(BUILD_DIR)
 	$(CC) $(CFLAGS_C99_STRICT) $< -lm -o $@
@@ -150,6 +155,7 @@ verify: verify-malloc
 	$(BUILD_DIR)/ternary_cml_2d_64b_v1_0_0 42 -1 0 256 > $(BUILD_DIR)/ternary_cml_2d_c99_receipt.txt
 	$(BUILD_DIR)/ternary_basin_entropy_64b_v1_0_0 42 0 1 64 128 > $(BUILD_DIR)/ternary_basin_entropy_c99_receipt.txt
 	$(BUILD_DIR)/ternary_attractor_3d_64b_v1_0_0 42 -1 1 256 > $(BUILD_DIR)/ternary_attractor_3d_c99_receipt.txt
+	$(BUILD_DIR)/ternary_kuramoto_ring_64b_v1_0_0 42 2 1 256 > $(BUILD_DIR)/ternary_kuramoto_ring_c99_receipt.txt
 	$(MAKE) --no-print-directory -C hardware/chiral_bell_jar_v1_1_0 BUILD_DIR="$(BUILD_DIR)/cbj" verify
 	$(PYTHON) madras/dandelion_communicator_madras_v5_0_0.py --verify
 	$(PYTHON) benchmarks/verify_agency_liability_countermodel_v1_1_0.py --seed 42 > $(BUILD_DIR)/cognitive_carriage_py_receipt.json
@@ -173,8 +179,9 @@ verify: verify-malloc
 	$(PYTHON) benchmarks/verify_ternary_cml_2d_bifurcation_v1_0_0.py --seed 42 --bin $(BUILD_DIR)/ternary_cml_2d_64b_v1_0_0 > $(BUILD_DIR)/ternary_cml_2d_py_receipt.txt
 	$(PYTHON) benchmarks/verify_ternary_basin_entropy_v1_0_0.py --seed 42 --bin $(BUILD_DIR)/ternary_basin_entropy_64b_v1_0_0 > $(BUILD_DIR)/ternary_basin_entropy_py_receipt.txt
 	$(PYTHON) benchmarks/verify_ternary_attractor_3d_v1_0_0.py --seed 42 --bin $(BUILD_DIR)/ternary_attractor_3d_64b_v1_0_0 > $(BUILD_DIR)/ternary_attractor_3d_py_receipt.txt
+	$(PYTHON) benchmarks/verify_ternary_kuramoto_ring_v1_0_0.py --seed 42 --bin $(BUILD_DIR)/ternary_kuramoto_ring_64b_v1_0_0 > $(BUILD_DIR)/ternary_kuramoto_ring_py_receipt.txt
 	env -u BASH_ENV bash "$(CURDIR)/scripts/audit_wfx_loot.sh" "$(CURDIR)"
-	@echo "[ === DANDELION OS v5.7.0 VERIFICATION SUITE PASSED (malloc = 0, --seed 42, CODE_SHOKUNIN_UNLATCHED = 255) === ]"
+	@echo "[ === DANDELION OS v5.8.0 VERIFICATION SUITE PASSED (malloc = 0, --seed 42, CODE_SHOKUNIN_UNLATCHED = 255) === ]"
 
 clean:
 	rm -rf "$(BUILD_DIR)"
