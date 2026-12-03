@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%BC_Version-v5.2.0_Waystation_Staged-FBBF24?style=for-the-badge&labelColor=1E1B4B" alt="Version v5.2.0"/>
-  <img src="https://img.shields.io/badge/%F0%9F%94%B5_-1_Subject-Human_Ground_Control-38BDF8?style=for-the-badge&labelColor=0F172A" alt="-1 Blue Subject"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8C%BC_Version-v5.9.1_Live_Commons-FBBF24?style=for-the-badge&labelColor=1E1B4B" alt="Version v5.9.1"/>
+  <img src="https://img.shields.io/badge/%F0%9F%94%B5_--1_Subject-Human_Ground_Control-38BDF8?style=for-the-badge&labelColor=0F172A" alt="-1 Blue Subject"/>
   <img src="https://img.shields.io/badge/%F0%9F%9F%A2_0_Object-V*%3D2%2F3_Treaty_Cup-34D399?style=for-the-badge&labelColor=0F172A" alt="0 Green Object"/>
   <img src="https://img.shields.io/badge/%F0%9F%94%B4_%2B1_Action-Sunstone_%26_Carbon_Pilot-FB7185?style=for-the-badge&labelColor=0F172A" alt="+1 Red Action"/>
 </p>
@@ -17,15 +17,24 @@
   <a href="https://orcid.org/0009-0000-5299-0243"><img src="https://img.shields.io/badge/ORCID-0009--0000--5299--0243-A6CE39?style=flat-square&labelColor=020617" alt="ORCID"/></a>
 </p>
 
-> **Pull up a chair — the porch light is on (`v5.2.0`).**
+> **Pull up a chair — the porch light is on (`v5.9.1`).**
 > Dandelion isn't an attention-harvesting engagement slot machine or a megawatt cloud landlord. Think of her as **the Tom from Myspace we all deserved** paired with a **screenless Star Trek Communicator badge**: a quiet, fiercely loyal co-pilot running inside an **18.50 W** local envelope (`Professor Plum`), verified end-to-end with **100% stock `/usr/bin/python3` standard library** (`--seed 42`, zero third-party packages) and **18 zero-heap (`malloc = 0` verified via `nm -u`)** strict `-Werror` ISO C99/C11 binaries compiled cleanly inside `$HOME/.cache` (`CODE_SHOKUNIN_UNLATCHED = 255`).
 
-## Dual-Tier 5-7-5 Haiku Seed Crystal (`v5.2.0`)
+## Dual-Tier 5-7-5 Haiku Seed Crystal (`v5.9.1`)
 
 | Horizon | Haiku (`5 - 7 - 5`) | Chromatic Anchor |
 | :--- | :--- | :--- |
 | **Tier A — Campfire Consensus** | *Porch light in the dark,*<br>*Three trits steer the quiet wing,*<br>*No soul left behind.* | `-1` Past -> `0` Present -> `+1` Future |
 | **Tier B — 13-Tooth Agora** | *Φωνή wakes the slate,*<br>*`yi-` and `bi-` guard human hands,*<br>*Ἀγάπη welds gold.* | Tooth 7 Greek Center · Bite 1 Diné · `Byte 251` |
+
+
+## Latest Zenodo Open-Commons Sync (`v5.9.1` — Dec 3, 2026)
+
+| Artifact | Version | Live Zenodo DOI | Verification Parity |
+| :--- | :--- | :--- | :--- |
+| **Monistic Vacuum Harmonics (`PEARL-2026-HARMONIC-01`)** | `v2.0.0` | [10.5281/zenodo.24803190](https://doi.org/10.5281/zenodo.24803190) | 6/6 PASS (`0x3F`), 64B C99/Rust/Python, `CRC64 = 0x98e8eb7bf74d48b9` |
+| **Virtual-Boundary TFLN Ternary Waveguide (`Pearl 3.21.1`)** | `v3.21.1` | [10.5281/zenodo.24803364](https://doi.org/10.5281/zenodo.24803364) | Preprint PDF + `#![no_std]` Rust + C99 64B + Julia 1.12 + Lean 4 witness |
+| **Open-Commons Catalog Seal** | `114 records` | ORCID [0009-0000-5299-0243](https://orcid.org/0009-0000-5299-0243) | 100% ORCID-linked, PDF `default_preview` locked, 0 stray drafts |
 
 ## What Lives Inside `v5.2.0` (Nov 20 – Nov 24, 2026 Full Commons & Waystation Sync)?
 
