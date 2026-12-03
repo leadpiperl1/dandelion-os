@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, hardware RTL, or verification suite, please cite it using the metadata below."
 title: "Dandelion Successor Architecture (v5.8.0): Landauer-Bounded Balanced Ternary Microkernel, rANS-243, OATC, & 64-Byte Governance Suite"
-version: 5.8.0
-date-released: 2026-12-01
+version: "5.9.0"
+date-released: "2026-12-03"
 doi: 10.5281/zenodo.24508791
 license: MIT
 repository-code: "https://github.com/leadpiperl1/dandelion-os"

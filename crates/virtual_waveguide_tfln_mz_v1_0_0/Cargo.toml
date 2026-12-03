@@ -1,0 +1,22 @@
+[package]
+name = "virtual_waveguide_tfln_mz"
+version = "1.0.0"
+edition = "2021"
+authors = ["Justin D. Grimm <leadpiperl1@gmail.com>"]
+license = "CC-BY-4.0"
+description = "Pearl 3.21.0 Virtual-Boundary Magnetophotoelectric & Gated TFLN Ternary Waveguide Multiplexing Kernel (no_std, zero-heap, 64B ABI)"
+
+[lib]
+name = "virtual_waveguide_tfln_mz"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+libm = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[workspace]
