@@ -1,0 +1,42 @@
+{
+  "title": "Proof of Life, Non-Anthropomorphic Graph Proliferation, and 32-Byte DND3 Dyadic Attestation at the Dec 2026 PQC Inflection (v1.1.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Grimm, Justin D.",
+      "affiliation": "Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA",
+      "orcid": "0009-0000-5299-0243"
+    }
+  ],
+  "description": "Formalizes a 100%-trust interior Proof-of-Life theorem anchored on local hardware custody (Ed25519 + YubiKey, S_runner == 0) that eliminates O(N^2 * d) nested Proof-of-Work verification tax inside sovereign peer meshes via constant-time 32-byte Dnd3ProofOfLifeFrame32B evaluation (13x13x13 L1 Manhattan parity + SipHash-2-4 MAC64, malloc == 0). Enforces single-membrane Byte 253 fail-closed hardware drops on zero-variance synthetic replays or unauthenticated exterior frames (ESP32-C5 / Lattice iCE40 Hop-0) and pairs with hybrid composite post-quantum agility (Ed25519 + ML-DSA-87, X25519 + ML-KEM-1024). Verified across ISO C99 (5/5 gates PASS) and #![forbid(unsafe_code)] Rust (4/4 suites PASS) under --seed 42 (exit 255).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.1.0",
+  "keywords": [
+    "Post-Quantum Cryptography",
+    "Proof of Life",
+    "SipHash-2-4",
+    "Zero-Heap C99",
+    "no_std Rust",
+    "DND3 Protocol"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24941919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24401748",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/leadpiperl1/dandelion-os",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Symplectic Hamiltonian Monte Carlo, Kubo-FDT Ornstein-Uhlenbeck Thermostat, and 64-Byte Leapfrog Stability Waveguides (v1.0.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Grimm, Justin D.",
+      "affiliation": "Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA",
+      "orcid": "0009-0000-5299-0243"
+    }
+  ],
+  "description": "Maps Hamiltonian Monte Carlo onto a zero-heap triadic waveguide pairing potential energy U(q) = -k_B T ln P(q|D), volume-preserving Velocity-Verlet/Leapfrog symplectic flow (det J = 1), and Kubo Second Fluctuation-Dissipation Theorem Ornstein-Uhlenbeck partial momentum refresh (alpha_ou = exp(-gamma_ou*eps/tau_c), sigma_ou = sqrt(k_B T (1 - alpha_ou^2))) maintaining exact stationary equipartition <p^2> = k_B T. On the curved Rosenbrock valley (b = 10.0, N = 5,000, L = 15, --seed 42), verifies the harmonic stability threshold eps_crit = 2/sqrt(kappa_max): stable shadow-Hamiltonian conservation at eps = 0.04 (acc = 0.9962, max|dH| = 0.2006, 0/5000 div, exit 255) and eps = 0.08 (acc = 0.9832, 0/5000 div) versus divergent transition collapse at eps = 0.16 (4,964/5,000 div, exit 254). Verified across ISO C99, #![no_std] Rust, and Julia 1.12 ccall (HmcTelemetry64B == 64 B, malloc == 0).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "keywords": [
+    "Hamiltonian Monte Carlo",
+    "Symplectic Integrator",
+    "Kubo FDT",
+    "Ornstein-Uhlenbeck",
+    "Zero-Heap C99",
+    "no_std Rust"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24803190",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24941919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/leadpiperl1/dandelion-os",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

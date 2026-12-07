@@ -1,0 +1,42 @@
+{
+  "title": "Jurisdictional Orthogonal Triangulation, Pre-Bartmoss Blackwall Resilience, and Zero-Heap Offline DND3 Mirroring (v1.0.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Grimm, Justin D.",
+      "affiliation": "Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA",
+      "orcid": "0009-0000-5299-0243"
+    }
+  ],
+  "description": "Formalizes three-stratum Jurisdictional Orthogonal Triangulation for open-commons scientific preservation under outbound national containment perimeters: (1) sovereign encrypted vault (client-side rclone crypt on Swiss Infomaniak kDrive + physical VeraCrypt Switchblade USB), (2) active transatlantic commons (GitHub content-addressed SHA-256 Merkle DAG + Zenodo DataCite DOIs), and (3) non-aligned out-of-bloc mirror (self-hosted Forgejo + Radicle P2P in South Africa/Chile). Pairs atomic multi-remote shipping (--dry-run default, S_runner == 0) with a freestanding ISO C99 256-byte static Dnd3OfflineDedupeRing (malloc == 0, --seed 42, exit 255) governing offline BLE/LoRa/Wi-Fi Direct epidemic 32-byte DND3 packet deduplication.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "keywords": [
+    "Jurisdictional Triangulation",
+    "Merkle DAG",
+    "Forgejo",
+    "Radicle",
+    "Offline Mesh",
+    "Zero-Heap C99"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24941919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24401748",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/leadpiperl1/dandelion-os",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "HilbNets Hilbert Bundles, Circulant Parallel Transport, and (n, d) Spectral Scaling vs. Hodge-Laplacian Waveguides (v1.0.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Grimm, Justin D.",
+      "affiliation": "Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA",
+      "orcid": "0009-0000-5299-0243"
+    }
+  ],
+  "description": "Synthesizes Hilbert-bundle fiber neural networks (HilbNets, arXiv:2605.06395v1) with Dandelion's Hodge-Laplacian cohomology kernels (ker(L_k) != 0) and Orthogonal Procrustes alignment. Enforces Gate 0 double-discretization stability (d <= n = 13) preventing empirical sheaf-Laplacian blowup, replaces dense O(d^2) edge transport with exact orthogonal circulant parallel transport Gamma_{y->x} = C_{shift} (||C^T C - I|| = 0, cutting 169 -> 13 parameters = 92.31% reduction on N = 13 rings), and collapses connection-Laplacian Dirichlet energy on twisted gauge fibers while verifying Gate 7 causal out-of-sample baseline alpha (Delta_alpha > 0 vs identity transport, persistence B0, and equipartition B2). Verified across ISO C99, #![no_std] Rust, and Python 3 (--seed 42, HilbCirculantFrame64B == 64 B, malloc == 0, exit 255).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "keywords": [
+    "Hilbert Bundles",
+    "Circulant Parallel Transport",
+    "Hodge Laplacian",
+    "Sheaf Neural Networks",
+    "64B ABI",
+    "Zero-Heap"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24941919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24803190",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/leadpiperl1/dandelion-os",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

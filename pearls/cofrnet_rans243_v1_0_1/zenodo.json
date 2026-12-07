@@ -1,0 +1,47 @@
+{
+  "title": "CoFrNet-rANS243: Continued-Fraction Rational Ladders, Symmetric Balanced-Ternary Arithmetic Coding, and Zero-Heap io_uring Parity (v1.0.1)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Grimm, Justin D.",
+      "affiliation": "Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA",
+      "orcid": "0009-0000-5299-0243"
+    }
+  ],
+  "description": "Unifies continued-fraction rational probability ladders (CoFrNetRung64B) with base-243 asymmetric numeral systems (rANS243), symmetric two-pole [-1/2, +1/2] balanced-ternary streaming arithmetic coding, and Linux io_uring fixed-buffer SPSC rings (CoFrNetRingHeader64B). On a non-stationary 512-symbol regime-shift stream (seed 0x20261122), online prequential adaptation achieves 0.9082 trits/symbol (93 payload bytes, 0 transmitted weights) with 149 automatic Byte 251 (0xFB) Kintsugi re-anchoring welds and 100% lossless round-trip recovery. Verified across ISO C99 (-std=c99 -Werror -pedantic, malloc == 0), #![no_std] Rust (CoFrNetRung64B == 64 B, status offset 60), and Julia 1.12 ccall under --seed 42 (exit 255).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.1",
+  "keywords": [
+    "Continued Fractions",
+    "rANS",
+    "Balanced Ternary",
+    "io_uring",
+    "Zero-Heap C99",
+    "no_std Rust"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24941919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24803190",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24803364",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/leadpiperl1/dandelion-os",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

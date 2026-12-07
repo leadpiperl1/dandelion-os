@@ -1,0 +1,47 @@
+{
+  "title": "Cuprate Dispersive Charge-Spin Velocity Lock and RIXS Phonon-Subtraction Waveguides (Pearl 3.23.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Grimm, Justin D.",
+      "affiliation": "Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA",
+      "orcid": "0009-0000-5299-0243"
+    }
+  ],
+  "description": "Unites stripe-ordered cuprate Resonant Inelastic X-ray Scattering (RIXS) dispersive charge-wave measurements (The Innovation Physics, 2026) with Pearl 3.15.1 tr-ARPES pseudogap recovery and Pearl 3.22.0 virtual-boundary waveguides. Momentum-dependent subtraction of the 55.0 meV bare bond-stretching phonon (with 5.2 meV softening at q_CDW = 0.25 r.l.u.) isolates dispersive charge modes tracking spin-wave velocity v_spin = 800.0 meV*A at recovered mean v_charge = 766.4535 meV*A (ratio 0.958067, within 5% walk-off lock, max phonon residual 8.674e-19). Verified across ISO C99, #![no_std] Rust, and Python 3 (--seed 42, CuprateDispersionFrame64B == 64 B, malloc == 0, CRC32 = 0xF6E612B0, exit 255).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "3.23.0",
+  "keywords": [
+    "Cuprates",
+    "RIXS",
+    "Charge-Spin Velocity Lock",
+    "Phonon Subtraction",
+    "Zero-Heap ABI",
+    "Balanced Ternary"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24803364",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24803190",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24941919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/leadpiperl1/dandelion-os",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

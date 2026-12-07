@@ -1,0 +1,8 @@
+[1/8] ZEN-COFRNET-RANS243-01 | v1.0.1  | https://doi.org/10.5281/zenodo.24942297
+[2/8] ZEN-PEARL-3-22-0       | v3.22.0 | https://doi.org/10.5281/zenodo.24942299
+[3/8] ZEN-PEARL-3-23-0       | v3.23.0 | https://doi.org/10.5281/zenodo.24942305
+[4/8] ZEN-HARMONIC-G6-02     | v2.1.0  | https://doi.org/10.5281/zenodo.24942312
+[5/8] ZEN-HMC-KUBO-FDT-01    | v1.0.0  | https://doi.org/10.5281/zenodo.24942315
+[6/8] ZEN-HILBNETS-HODGE-01  | v1.0.0  | https://doi.org/10.5281/zenodo.24942317
+[7/8] ZEN-POL-DND3-PQC-01    | v1.1.0  | https://doi.org/10.5281/zenodo.24942325
+[8/8] ZEN-TRI-BLOC-MIRROR-01 | v1.0.0  | https://doi.org/10.5281/zenodo.24942338

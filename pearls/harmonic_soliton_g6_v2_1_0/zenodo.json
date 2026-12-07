@@ -1,0 +1,47 @@
+{
+  "title": "Optical Temporal Reflection, Sub-Cycle Gate G6 (0x7F), and Reflectionless Keyhole Parity (PEARL-2026-HARMONIC-01 v2.1.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Grimm, Justin D.",
+      "affiliation": "Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA",
+      "orcid": "0009-0000-5299-0243"
+    }
+  ],
+  "description": "Extends PEARL-2026-HARMONIC-01 (DOI 10.5281/zenodo.24803190) by integrating optical sub-cycle (<13 fs) indium-doped CdO epsilon-near-zero (ENZ) temporal reflection (Segal & Segev, Science, Dec 3, 2026) as the optical-frequency sealed-charge benchmark (eta = 1, [[D]] = 0) alongside the 24-cell switched-LC ladder. Upgrades the verification gate mask from 0x3F (6/6) to 0x7F (7/7), adding Gate G6: 1D sealed-charge reflection fraction = 0.1000 (exact 1/10 at r = 2.0 vs <0.001 adiabatic) and 2D U(1) vortex temporal quench inverting kx (+1.500 -> -1.500) while preserving topological winding w = +1.000000. Locks reflectionless keyhole at eta* = 2/3 across ISO C99, #![no_std] Rust, Python 3 (--seed 42, CRC64 = 0x98e8eb7bf74d48b9), and a 112-line Lean 4 witness (0 sorry, exit 255).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "2.1.0",
+  "keywords": [
+    "Optical Temporal Reflection",
+    "Epsilon-Near-Zero",
+    "Topological Solitons",
+    "Mori-Zwanzig",
+    "Lean 4",
+    "64B ABI"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24803190",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24803364",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24941919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/leadpiperl1/dandelion-os",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

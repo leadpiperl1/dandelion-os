@@ -1,0 +1,47 @@
+{
+  "title": "Non-Volatile Cation-Gated Protonated GaN and TFLN Virtual-Boundary Ternary Waveguides (Pearl 3.22.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Grimm, Justin D.",
+      "affiliation": "Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA",
+      "orcid": "0009-0000-5299-0243"
+    }
+  ],
+  "description": "Formalizes protonated layered GaN (Won et al., Nature Photonics, Dec 2026) as a finite-thickness 3D planar macromolecular slab (gallery d = 0.65 nm) and couples its Spin-1 Blume-Capel triple-well cation gallery u = z/d in {-0.5, 0.0, +0.5} beneath Pearl 3.21.0 co-planar TFLN virtual-boundary waveguide electrodes to lock persistent remnant phase detuning at 0 W static hold. Zero-bias barrier Delta E_a(0) = 1.3500 eV yields 151.32 yr nominal 300 K retention (N=1,024 MC --seed 42: 29.76 yr 5th-pct, 152.23 yr median; stream min 32.28 yr >= 10 yr), switching dissipation 4.8208e-21 J >= k_B T ln 3, mean TFLN eta_TL = 0.999769, and bit-exact 64B C99/Rust/Python parity (CRC32 = 0xC52C67F0) plus standalone Lean 4 witness (0 sorry, exit 255).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "3.22.0",
+  "keywords": [
+    "Protonated GaN",
+    "TFLN Waveguide",
+    "Blume-Capel",
+    "Balanced Ternary",
+    "Non-Volatile Photonics",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24803364",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24788683",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24941919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/leadpiperl1/dandelion-os",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

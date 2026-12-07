@@ -1,0 +1,80 @@
+{
+  "wave_id": "PROFPLUM_PRE_MOVE_ZENODO_WAVE_2026_12_07",
+  "date": "2026-12-07",
+  "orcid": "0009-0000-5299-0243",
+  "count": 8,
+  "records": [
+    {
+      "code": "ZEN-COFRNET-RANS243-01",
+      "slug": "cofrnet_rans243_v1_0_1",
+      "version": "1.0.1",
+      "pdf": "00_CoFrNet_rANS243_Continuant_Waveguide_v1_0_1.pdf",
+      "pdf_sha256": "a700fa0db5e90ecbda5d039b3dc6927a3d5e1e8bf9b8ad0ba97cb3ce3005f319",
+      "zip": "dandelion_cofrnet_rans243_v1_0_1_zenodo_bundle.zip",
+      "zip_sha256": "d35dc5e119daf0bbcb864f7165eec9e0e3a2bcbb40b1ca9addef9f591f5430a0"
+    },
+    {
+      "code": "ZEN-PEARL-3-22-0",
+      "slug": "pearl_3_22_0_gan_tfln",
+      "version": "3.22.0",
+      "pdf": "00_Pearl_3_22_0_Protonated_GaN_TFLN_Waveguide.pdf",
+      "pdf_sha256": "947518596903c0961f28f9e7fee8275b98895e5a72b72fa3ea0f0ec8ad2f50b2",
+      "zip": "pearl_3_22_0_gan_tfln_zenodo_bundle.zip",
+      "zip_sha256": "8b7145aeb70ab6124bdc92f762161534f1f3bd6e359277dee081f7e8ffb44293"
+    },
+    {
+      "code": "ZEN-PEARL-3-23-0",
+      "slug": "pearl_3_23_0_cuprate_rixs",
+      "version": "3.23.0",
+      "pdf": "00_Pearl_3_23_0_Cuprate_RIXS_Velocity_Lock.pdf",
+      "pdf_sha256": "54fe9fd3b7cf0438837ddb6b42019701f379f83631c7a6074329ada6a7383e2e",
+      "zip": "pearl_3_23_0_cuprate_rixs_zenodo_bundle.zip",
+      "zip_sha256": "b62f946920026676ac3e9f87d25af2f31c7c8a5dca5677f4699e1b59e66c49b7"
+    },
+    {
+      "code": "ZEN-HARMONIC-G6-02",
+      "slug": "harmonic_soliton_g6_v2_1_0",
+      "version": "2.1.0",
+      "pdf": "00_Harmonic_Soliton_Gate_G6_Optical_Temporal_Reflection_v2_1_0.pdf",
+      "pdf_sha256": "12a1dd7b6ae0430ad6fa53bae9a168281aced32fb07872664c23a4d6c0d7663b",
+      "zip": "harmonic_soliton_gate_g6_v2_1_0_zenodo_bundle.zip",
+      "zip_sha256": "fb7b470536d6ec4cb77b9fbde3847619d96385abf2334ddd8bb0e01a14800909"
+    },
+    {
+      "code": "ZEN-HMC-KUBO-FDT-01",
+      "slug": "symplectic_hmc_kubo_fdt_v1_0_0",
+      "version": "1.0.0",
+      "pdf": "00_Symplectic_HMC_Kubo_FDT_Leapfrog_Waveguide_v1_0_0.pdf",
+      "pdf_sha256": "4a34d558ba13e41f47b4908240b203d550ada80d7cb355d4d7ffc1d362842dcf",
+      "zip": "symplectic_hmc_kubo_fdt_v1_0_0_zenodo_bundle.zip",
+      "zip_sha256": "977dfdedfdf471766ae8ddd6bb7741bcfccd581e09d9b4eab3f771e98f054501"
+    },
+    {
+      "code": "ZEN-HILBNETS-HODGE-01",
+      "slug": "hilbnets_circulant_hodge_v1_0_0",
+      "version": "1.0.0",
+      "pdf": "00_HilbNets_Circulant_Hodge_Waveguides_v1_0_0.pdf",
+      "pdf_sha256": "ddd10a1f0308cd7a43af05b45270899eb9b26a9ed914e00b8b9681034c894030",
+      "zip": "hilbnets_circulant_hodge_v1_0_0_zenodo_bundle.zip",
+      "zip_sha256": "8c4f9e75ecba7debb8f4e3554ef25db15ff15610f209cba6b707b3c436c22ab8"
+    },
+    {
+      "code": "ZEN-POL-DND3-PQC-01",
+      "slug": "proof_of_life_dnd3_pqc_v1_1_0",
+      "version": "1.1.0",
+      "pdf": "00_Proof_of_Life_DND3_Graph_Proliferation_PQC_v1_1_0.pdf",
+      "pdf_sha256": "7e0699cc79f9124701dbbf837fecc46f5a0631958d4ddba489ef567154f32e17",
+      "zip": "proof_of_life_dnd3_pqc_v1_1_0_zenodo_bundle.zip",
+      "zip_sha256": "5bc30df77d89f487b9105e2768490d24438d6a3d0e72799f320c972a303db78d"
+    },
+    {
+      "code": "ZEN-TRI-BLOC-MIRROR-01",
+      "slug": "tri_bloc_blackwall_mirror_v1_0_0",
+      "version": "1.0.0",
+      "pdf": "00_Jurisdictional_Orthogonal_Triangulation_Tri_Bloc_Mirror_v1_0_0.pdf",
+      "pdf_sha256": "dcf3db055e3e7d62012eb37a41bc9f3079cc777a1894526c165f4a560f0dbd4a",
+      "zip": "tri_bloc_blackwall_mirror_v1_0_0_zenodo_bundle.zip",
+      "zip_sha256": "4e77e7b764dbd88bccf482b7d0b94e970940ec7fbdb22397d80f4d063aeb8908"
+    }
+  ]
+}
