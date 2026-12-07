@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or preprint, please cite it using the metadata below."
+title: "Non-Erasure Odd-Parity Quorums and Mori-Zwanzig Witness Moot: 64-Byte Zero-Heap Epistemic Provenance Frames (v1.0.1)"
+version: "1.0.1"
+date-released: "2026-12-07"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/leadpiperl1/dandelion-os"
+authors:
+  - family-names: "Grimm"
+    given-names: "Justin D."
+    orcid: "https://orcid.org/0009-0000-5299-0243"
+    affiliation: "Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA"
+keywords:
+  - odd-parity quorum
+  - Mori-Zwanzig projection
+  - non-erasure provenance
+  - balanced ternary
+  - zero-heap C99
+  - no_std Rust

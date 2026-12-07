@@ -1,0 +1,22 @@
+[package]
+name = "dandelion_cofrnet"
+version = "1.0.1"
+edition = "2021"
+authors = ["Justin D. Grimm <ORCID:0009-0000-5299-0243>"]
+license = "MIT OR Apache-2.0"
+description = "no_std Rust continuant-stabilized rational approximation kernel with 64-byte L1 cache-line parity"
+
+[lib]
+name = "dandelion_cofrnet"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+libm = "0.2"
+
+[workspace]
+
+[profile.release]
+panic = "abort"
+
+[profile.dev]
+panic = "abort"

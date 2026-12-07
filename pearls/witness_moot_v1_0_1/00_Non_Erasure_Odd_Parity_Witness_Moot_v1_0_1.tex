@@ -1,0 +1,99 @@
+\documentclass[twocolumn,10pt]{article}
+\usepackage[margin=0.72in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,urlcolor=blue!60!black,citecolor=blue!60!black}
+
+\title{\bfseries Non-Erasure Odd-Parity Quorums and Mori--Zwanzig Witness Moot:\\
+64-Byte Zero-Heap Epistemic Provenance Frames (v1.0.1)}
+\author{Justin D. Grimm\thanks{ORCID: \texttt{0009-0000-5299-0243}. Independent Dandelion Substrate Research Group, Gurley, Alabama 35748, USA. Open-Commons Repository: \url{https://github.com/leadpiperl1/dandelion-os}.}}
+\date{December 7, 2026 \quad|\quad Release ID: \texttt{ZEN-MOOT-WITNESS-02} \quad|\quad License: CC-BY-4.0}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Distributed consensus protocols routinely discard dissenting or superseded historical states once a quorum commits, erasing the epistemic boundary between resolved measurements and unresolved environmental drift. We formulate a deterministic, append-only \emph{Witness Moot} architecture combining a 13-node ($12 + 1$) odd-parity Byzantine quorum ($f = 4$ Byzantine / $t = 6$ crash fault tolerance) with an exact integer Mori--Zwanzig orthogonal projection ($\mathcal{P} + \mathcal{Q} = \mathcal{I}$ in Q16.16 fixed-point arithmetic, anchored at the Blume--Capel $V^{\ast} = 2/3$ keyhole). Every attestation is serialized into a 64-byte L1 cache-line aligned, zero-heap wire frame (\texttt{WitnessMootFrame64B}, \texttt{malloc == 0}) carrying an append-only parent seal hash, an explicit non-erasure divergence marker (Byte \texttt{251 / 0xFB}), an ECMA-182 CRC64 digest, and an unlatched open-boundary exit status (\texttt{255 / 0xFF}). Bit-exact parity (\texttt{CRC64 = 0x48B34C41E96EBE3F}) is verified across freestanding ISO C99 (\texttt{-std=c99 -Werror -pedantic}), \texttt{\#![no\_std]} Rust (\texttt{\#![forbid(unsafe\_code)]}), and pure Python 3 stdlib under deterministic \texttt{--seed 42}.
+\end{abstract}
+
+\noindent\fcolorbox{black!70}{gray!8}{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{\footnotesize
+\textbf{Page-1 Falsification Box (Moonshot 6-Gate):}\\[2pt]
+\textbf{Falsification Criterion:} The architecture is falsified if (1) \texttt{sizeof(WitnessMootFrame64B)} $\neq 64$ B or \texttt{offsetof(crc64\_ecma)} $\neq 56$ B on any little-endian LP64/ILP32 target; (2) dynamic heap symbols (\texttt{malloc}, \texttt{free}) appear in the linked C99 binary (\texttt{nm -u}); (3) Mori--Zwanzig Q16.16 conservation violates $P + Q = 65536$; or (4) C99 and Python 3 (\texttt{--seed 42}) diverge on ECMA-182 CRC64 (\texttt{0x48B34C41E96EBE3F}).
+}}\vspace{4pt}
+
+\section{Introduction and Odd-Parity Quorum Invariant}
+Standard consensus ledgers prioritize state-machine overwriting: once a block or transaction is finalized, alternative witness paths are garbage-collected. In scientific metrology, archival forensics, and safety-critical telemetry, however, the divergence between an initial observation at $t_0$ and a retrospective revision at $t_1$ is primary physical signal rather than noise.
+
+To guarantee tie-free adjudication without central authority, we anchor the Witness Moot on an odd-parity $N = 12 + 1 = 13$ node quorum (bitmask \texttt{0x1FFF}). Compared to an $N = 8$ baseline ($t = 3$ crash, $f = 2$ Byzantine), the $N = 13$ prime ring doubles both crash fault tolerance ($t = \lfloor(13-1)/2\rfloor = 6$) and Byzantine fault tolerance ($f = \lfloor(13-1)/3\rfloor = 4$) while eliminating even-parity split-brain deadlocks.
+
+\section{Mori--Zwanzig Partition and Thermodynamic Floor}
+Let $\mathcal{L}$ denote the evolution generator of an observed physical or archival stream. We partition the state space via orthogonal projectors $\mathcal{P}$ and $\mathcal{Q} = \mathcal{I} - \mathcal{P}$:
+\begin{equation}
+\mathcal{P} + \mathcal{Q} = \mathcal{I}, \qquad \mathcal{P}^2 = \mathcal{P}, \qquad \mathcal{Q}^2 = \mathcal{Q}, \qquad \mathcal{P}\mathcal{Q} = 0.
+\end{equation}
+In Q16.16 fixed-point representation ($\mathcal{I} \equiv 65536$), the canonical Blume--Capel tricritical keyhole ($V^{\ast} = 2/3$) partitions resolved witness projection $P_{\text{Q16}} = 43691$ ($\approx 2/3$) and uncollapsed memory residual $Q_{\text{Q16}} = 21845$ ($\approx 1/3$), preserving $P_{\text{Q16}} + Q_{\text{Q16}} = 65536$ identically with zero floating-point drift.
+
+Under Landauer's principle for balanced-ternary states $\{-1, 0, +1\}$, erasing one trit of witness history incurs an irreducible thermodynamic dissipation floor at $T = 300.0\text{ K}$ of
+\begin{equation}
+E_{\min,3} = k_{\text{B}} T \ln 3 \approx 4.550394 \times 10^{-21}\text{ J/trit}.
+\end{equation}
+By preserving historical divergence via an append-only \texttt{parent\_seal\_hash} and marking retrospective drift with out-of-band Byte \texttt{251 (0xFB)}, the Witness Moot avoids unnecessary epistemic erasure.
+
+\begin{figure}[t]
+\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(82,18)
+  \put(0,2){\fcolorbox{blue!60!black}{blue!8}{\parbox[c][12mm][c]{21mm}{\centering\scriptsize\textbf{Subject (-1)}\\13-Node Quorum\\\texttt{0x1FFF} ($f=4$)}}}
+  \put(24.5,9){\vector(1,0){4}}
+  \put(29,2){\fcolorbox{green!50!black}{green!8}{\parbox[c][12mm][c]{22mm}{\centering\scriptsize\textbf{Object (0)}\\$\mathcal{P}+\mathcal{Q}=\mathcal{I}$\\$43691+21845$}}}
+  \put(54.5,9){\vector(1,0){4}}
+  \put(59,2){\fcolorbox{red!60!black}{red!8}{\parbox[c][12mm][c]{21mm}{\centering\scriptsize\textbf{Action (+1)}\\64 B Frame\\CRC64 / Exit 255}}}
+\end{picture}
+\caption{Triadic Witness Moot pipeline mapping odd-parity quorum verification, exact Q16.16 Mori--Zwanzig conservation, and 64-byte zero-heap wire sealing.}
+\end{figure}
+
+\section{64-Byte Cache-Line ABI Specification}
+Table~\ref{tab:abi} specifies the exact little-endian binary layout of \texttt{WitnessMootFrame64B} enforced at compile time in both ISO C99 and \texttt{\#![no\_std]} Rust.
+
+\begin{table}[h]
+\centering
+\caption{Binary layout of \texttt{WitnessMootFrame64B} (64 B, align 64).}
+\label{tab:abi}
+\footnotesize
+\begin{tabular}{@{}clll@{}}
+\toprule
+Offset & Field & Type & Invariant \\
+\midrule
+\texttt{0x00} & \texttt{magic} & \texttt{u32} & \texttt{0x4D4F4F54} (\texttt{"MOOT"}) \\
+\texttt{0x04} & \texttt{version} & \texttt{u16} & \texttt{0x0101} (\texttt{v1.0.1}) \\
+\texttt{0x06} & \texttt{quorum\_mask} & \texttt{u16} & \texttt{0x1FFF} (13 nodes) \\
+\texttt{0x08} & \texttt{observer\_id} & \texttt{u64} & SplitMix64 key \\
+\texttt{0x10} & \texttt{event\_epoch\_ns} & \texttt{u64} & Monotonic UTC ns \\
+\texttt{0x18} & \texttt{parent\_seal\_hash} & \texttt{u64} & Non-zero prior hash \\
+\texttt{0x20} & \texttt{p\_subspace\_q16} & \texttt{i32} & $43691$ ($\approx 2/3$) \\
+\texttt{0x24} & \texttt{q\_residual\_q16} & \texttt{i32} & $21845$ ($\approx 1/3$) \\
+\texttt{0x28} & \texttt{stress\_entropy\_q16} & \texttt{u32} & $16384$ ($0.25$) \\
+\texttt{0x2C} & \texttt{gate\_mask} & \texttt{u16} & \texttt{0x001F} (5/5 gates) \\
+\texttt{0x2E} & \texttt{seam\_marker} & \texttt{u8} & \texttt{251 (0xFB)} \\
+\texttt{0x2F} & \texttt{exit\_status} & \texttt{u8} & \texttt{255 (0xFF)} \\
+\texttt{0x30} & \texttt{state\_digest} & \texttt{u64} & Statement commitment \\
+\texttt{0x38} & \texttt{crc64\_ecma} & \texttt{u64} & ECMA-182 over \texttt{[0..55]} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Deterministic Verification Receipts}
+Both \texttt{dandelion\_witness\_moot\_64b\_v1\_0\_1.c} (compiled with \texttt{gcc -std=c99 -O2 -Wall -Wextra -Werror -pedantic}, zero heap symbols via \texttt{nm -u}) and \texttt{verify\_witness\_moot\_v1\_0\_1.py --seed 42} execute in $< 5\text{ ms}$, pass 5/5 gates (\texttt{0x001F}), emit identical ECMA-182 checksum \texttt{0x48B34C41E96EBE3F}, and return \texttt{255} (\texttt{CODE\_SHOKUNIN\_UNLATCHED}).
+
+\section{Open Boundary ($N_{\max} - 1$)}
+In accordance with the unlatched exit invariant (\texttt{CODE\_SHOKUNIN\_UNLATCHED = 255}), bytes \texttt{0x06..0x07} and \texttt{0x28..0x2B} remain open for downstream multi-node hardware attestation (ESP32-C5 / Lattice iCE40) and Lean 4 formalization.
+
+\begin{thebibliography}{9}
+\bibitem{landauer1961} R. Landauer, ``Irreversibility and heat generation in the computing process,'' \emph{IBM J. Res. Dev.} \textbf{5}(3), 183--191 (1961).
+\bibitem{mori1965} H. Mori, ``Transport, collective motion, and Brownian motion,'' \emph{Prog. Theor. Phys.} \textbf{33}(3), 423--455 (1965).
+\bibitem{grimm2026} J. D. Grimm, ``Monistic Vacuum Harmonics and Topological Soliton Waveguides (v2.0.0),'' Zenodo DOI: \href{https://doi.org/10.5281/zenodo.24803190}{10.5281/zenodo.24803190} (2026).
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,71 @@
+{
+  "manifest_id": "WAYSTATION_MANIFEST_2026_12_07_v1_0_0",
+  "generated_utc": "2026-12-07T14:40:00Z",
+  "operator": {
+    "name": "Justin D. Grimm",
+    "callsign": "K-Lani 13 Actual / kehlani13",
+    "orcid": "0009-0000-5299-0243",
+    "github": "leadpiperl1"
+  },
+  "target_node": "profplum (Fedora Linux /home/kehlani13)",
+  "invariants": {
+    "seed": 42,
+    "exit_state": 255,
+    "exit_symbol": "CODE_SHOKUNIN_UNLATCHED",
+    "zero_heap": true,
+    "abi_alignment_bytes": 64
+  },
+  "verified_builds": [
+    {
+      "filename": "00_Non_Erasure_Odd_Parity_Witness_Moot_v1_0_1.pdf",
+      "size_bytes": 246663,
+      "sha256": "6d6c0827c90cc922d30679b19b7ba0a2aaa6e676b8cbaced2014b26914538101",
+      "target_drive_folder": "RAW_OUTBOX"
+    },
+    {
+      "filename": "dandelion_witness_moot_v1_0_1_zenodo_bundle.zip",
+      "size_bytes": 250987,
+      "sha256": "6468e2ed07828fc522ea230f6fefddca26f4f0fbe812013601cff2ad90231802",
+      "target_drive_folder": "RAW_OUTBOX"
+    },
+    {
+      "filename": "dandelion_cofrnet_v1_0_1_release.zip",
+      "size_bytes": 11615,
+      "sha256": "a7b33608bb6359479f34c6e52c8bfecd1584c42e28863c8d7271592c268d06da",
+      "target_drive_folder": "RAW_OUTBOX"
+    },
+    {
+      "filename": "bloch_step_waveguide_64b_v1_0_1.zip",
+      "size_bytes": 2981,
+      "sha256": "2985643427e3c5a048c351e9c63720d008b111d11800410d0acd8122886a6f4e",
+      "target_drive_folder": "Ternary Benchmarks & Code"
+    }
+  ],
+  "parity_receipts": {
+    "witness_moot_v1_0_1": {
+      "gates": "5/5 (0x001F)",
+      "crc64_ecma182": "0x48B34C41E96EBE3F",
+      "c99_flags": "-std=c99 -O2 -Wall -Wextra -Werror -pedantic",
+      "zero_heap": true,
+      "exit_code": 255
+    },
+    "cofrnet_v1_0_1": {
+      "fixes": [
+        "added <sys/uio.h>",
+        "replaced aligned_alloc/free with 64B-aligned static ring buffer",
+        "fixed broken printf string literal"
+      ],
+      "c99_flags": "-std=c99 -O2 -Wall -Wextra -Werror -pedantic",
+      "zero_heap": true,
+      "exit_code": 255
+    },
+    "bloch_step_waveguide_64b_v1_0_1": {
+      "fixes": [
+        "removed erroneous 4B _padding in Rust struct so sizeof == 64 B across C99/Rust/Python"
+      ],
+      "crc32_ieee": "0xCAE8827D",
+      "zero_heap": true,
+      "exit_code": 255
+    }
+  }
+}
