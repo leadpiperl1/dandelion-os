@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "harness": "dandelion-two-ledger-core-lean4",
+  "context_anchor": "Dandelion OS / Two-Ledger / non-erasure / ORCID 0009-0000-5299-0243 / leadpiperl1",
+  "code_shokunin_unlatched": 255,
+  "external_dependencies": [],
+  "statement_file": "verification/two_ledger/Statements.lean",
+  "statement_sha256": "f986130c5386881648aa8c3ade8a4f5afd87208a45207ff237617320399e4208",
+  "proof_file": "verification/two_ledger/Proofs/Witness.lean",
+  "proof_sha256": "2d5554069ffeef5f1e0711c7d9cca465bbb1f3bed8e2be29dc96734711fcf550",
+  "check_file": "verification/two_ledger/Check/R0001.lean",
+  "check_sha256": "e1b417dbc656fabefb9a881e0bfe835a8a2fb2dce9fc6801f86c50223250502e",
+  "reference_witness_file": "verification/StatementWitness_VPVNP_v1_0_0.lean",
+  "reference_witness_sha256": "7af5c0b613ef4fa7d3a5373c6e207b3077a37c42561f3ef8e34c317a08ac12c0",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "claims_lean_contradicts": [],
+  "text_changed_by_us": "Wraps verification/StatementWitness_VPVNP_v1_0_0.lean (DOI: 10.5281/zenodo.24508791) read-only as canary R0001 with zero edits to the reference witness; physical joule and ECMA-182 CRC-64 metrology remain in the C99/Python verifiers while pure core Lean 4 certifies exact characteristic-2/0/F_3 permanent-determinant separation and balanced-ternary {-1, 0, +1} non-collapse.",
+  "results": [
+    {
+      "id": "R0001",
+      "namespace": "Dandelion.TwoLedger",
+      "check_file": "verification/two_ledger/Check/R0001.lean",
+      "pairs": [
+        {
+          "statement": "r0001a_char2_perm_det_collapse",
+          "proof": "r0001a_char2_perm_det_collapse_proved"
+        },
+        {
+          "statement": "r0001b_ham_cycle_survives_char2",
+          "proof": "r0001b_ham_cycle_survives_char2_proved"
+        },
+        {
+          "statement": "r0001c_char0_and_f3_separation",
+          "proof": "r0001c_char0_and_f3_separation_proved"
+        },
+        {
+          "statement": "r0001d_balanced_ternary_non_collapse",
+          "proof": "r0001d_balanced_ternary_non_collapse_proved"
+        },
+        {
+          "statement": "r0001e_balanced_ternary_trichotomy",
+          "proof": "r0001e_balanced_ternary_trichotomy_proved"
+        },
+        {
+          "statement": "r0001_canary_bundle",
+          "proof": "r0001_canary_bundle_proved"
+        }
+      ]
+    }
+  ]
+}
